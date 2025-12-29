@@ -1,6 +1,7 @@
 import 'package:custom_button_builder/custom_button_builder.dart';
 import 'package:device_frame/device_frame.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter_svg/svg.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:provider/provider.dart';
 
@@ -49,10 +50,10 @@ class PhoneHomeScreen extends StatelessWidget {
                             },
                             width: 45,
                             height: 45,
-                            asset: apps[index].assetPath != null
-                                ? ButtonAsset(apps[index].assetPath!,
-                                    width: 25, height: 25)
-                                : null,
+                            // asset: apps[index].assetPath != null
+                            //     ? ButtonAsset(apps[index].assetPath!,
+                            //         width: 25, height: 25)
+                            //     : null,
                             backgroundColor: apps[index].color,
                             child: apps[index].assetPath == null
                                 ? Center(
@@ -62,7 +63,8 @@ class PhoneHomeScreen extends StatelessWidget {
                                       color: Colors.black,
                                     ),
                                   )
-                                : null,
+                                : SvgPicture.asset(apps[index].assetPath!,
+                                    width: 25, height: 25),
                           ),
                           SizedBox(
                             width: 60,

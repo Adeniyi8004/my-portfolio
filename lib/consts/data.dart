@@ -100,29 +100,23 @@ List<AppModel> apps = [
       icon: Icons.ac_unit_rounded,
       screen: const Skills()),
   AppModel(
-    title: "Youtube",
-    assetPath: "assets/icons/youtube.svg",
-    color: Colors.white,
-    link: youtubeChannel,
-  ),
-  AppModel(
     title: "LinkedIn",
     assetPath: "assets/icons/linkedin.svg",
     color: Colors.white,
     link: linkedIn,
   ),
   AppModel(
-    title: "Twitter/X",
-    assetPath: "assets/icons/twitter.svg",
+    title: "Whatsapp",
+    assetPath: "assets/icons/whatsapp-icon.svg",
     color: Colors.white,
-    link: twitter,
+    link: whatsapp,
   ),
-  AppModel(
-    title: "Topmate",
-    assetPath: "assets/icons/topMate.png",
-    color: Colors.white,
-    link: topMate,
-  ),
+  // AppModel(
+  //   title: "Topmate",
+  //   assetPath: "assets/icons/topMate.png",
+  //   color: Colors.white,
+  //   link: topMate,
+  // ),
   AppModel(
       title: "Experience",
       color: Colors.white,
@@ -151,113 +145,120 @@ List<AppModel> apps = [
 final List<JobExperience> education = [
   JobExperience(
     color: Colors.red,
-    location: "Patiala, India",
-    title: 'Computer Engineering',
-    company: 'Thapar Institure of Engineering',
-    startDate: 'June 2021',
-    endDate: 'Present',
-    bulletPoints: [
-      "Currently in the final year of my college!",
-    ],
-  ),
-  JobExperience(
-    color: Colors.blue,
-    location: "Patiala, India",
-    title: 'Diploma in Computer Science',
-    company: 'Thapar Polytechnic College',
+    location: "Lagos, Nigeria",
+    title: 'Electrical and Electronics Engineering',
+    company: 'University Of Lagos',
     startDate: 'June 2018',
-    endDate: 'June 2021',
+    endDate: 'January 2025',
     bulletPoints: [
-      'Some of the best years of college life',
+      "Graduate of the University of Lagos",
     ],
   ),
 ];
 
 final List<JobExperience> jobExperiences = [
   JobExperience(
+    color: Colors.redAccent,
+    location: "Lagos, Nigeria",
+    title: 'IT Support Intern',
+    company: 'DNY Initiatives',
+    startDate: 'May 2016',
+    endDate: 'Sept 2017',
+    bulletPoints: [
+      "Installed and configured operating systems, software, and networks.",
+      "Assisted in troubleshooting hardware and software issues. ",
+      "Provided technical support and trained new employees on IT tools. .",
+    ],
+  ),
+  JobExperience(
+    color: Colors.yellow,
+    location: "Remote",
+    title: 'Mobile Developer',
+    company: 'Automotion Solutions',
+    startDate: 'Sept 2024',
+    endDate: 'Nov 2025',
+    bulletPoints: [
+      "Designed, developed, and maintained scalable mobile applications for the Payit platform across [iOS/Android/Both] ecosystems.",
+      "Collaborated closely with cross-functional teams including product managers, backend developers, and UI/UX designers to deliver seamless user experiences.",
+      "Integrated secure payment solutions, biometric authentication, and API-driven services for public and private sector digital services.",
+      "Optimized application performance, improved app stability, and ensured responsiveness across a wide range of mobile devices.",
+      "Implemented CI/CD pipelines for mobile releases to streamline testing, deployment, and updates.",
+    ],
+  ),
+  JobExperience(
     color: Colors.blue,
-    location: "Banglore, India",
-    title: 'Full Stack Developer',
-    company: 'Stimuler',
-    startDate: 'Feb 2023',
+    location: "Lagos, Nigeria",
+    title: 'IT Support',
+    company: 'University of Lagos (Staff Training Unit)',
+    startDate: ' July 2025',
     endDate: 'Present',
     bulletPoints: [
-      "Actively develop and manage push notifications to engage users effectively.",
-      "Successfully set up in-app purchase functionality for both iOS and Android platforms.",
-      "Utilize the Provider package for streamlined state management and implement real-time data streams.",
-      "Employ Amplitude and Firebase Analytics to track and analyze user behavior, informing data-driven decisions.",
-      "The Startup has over 3,00,000 lakh active users",
+      "Automated training certificate generation using Google Apps Script, Google Slides, and Google Fonts, significantly reducing manual processing time and errors.",
+      "Designed and standardized certificate templates for various staff training programs in line with University of Lagos branding and quality standards.",
+      "Customized certificates dynamically with participant data (names, course titles, dates, and signatures) for large-scale training cohorts.",
+      "Facilitated training sessions for University of Lagos staff on emerging technologies, including Artificial Intelligence (AI), digital productivity tools, and technology applications relevant to their professional fields.",
+      "Assisted in onboarding and guiding staff on Coursera course registration, enrollment, and learning pathways to support continuous professional development.",
+      "Provided technical support to staff during online training programs and digital learning initiatives.",
+      "Collaborated with the Staff Training Unit to improve digital workflows and enhance the efficiency of training administration.",
+      "Documented training processes and created simple guides to help staff adopt new technologies more easily.",
     ],
   ),
   // Add more job experiences here...
-  JobExperience(
-    color: Colors.redAccent,
-    location: "Remote",
-    title: 'Flutter Developer',
-    company: 'Perpetuum India',
-    startDate: 'Oct 2022',
-    endDate: 'Jan 2023',
-    bulletPoints: [
-      "Establish voice calling functionality using Agora SDK to enable real-time communication within the app.",
-      "Implement intricate animations using Rive, enhancing the app's visual appeal and engagement.",
-      "Collaborate directly with Stanza Living's CTO, gaining insights into industry best practices and cutting-edge technologies.",
-      "Acquire proficiency in server-driven UI setup, optimizing app flexibility and scalability through dynamic configuration.",
-    ],
-  ),
-  JobExperience(
-    color: Colors.orangeAccent,
-    location: "Remote",
-    title: 'App Architecture Intern',
-    company: 'Habeato',
-    startDate: 'Oct 2021',
-    endDate: 'Nov 2021',
-    bulletPoints: [
-      "Collaborated with founders to develop a HealthifyMe clone, demonstrating strong teamwork and app development skills.",
-      "Engineered complex animations to enhance user experience and app visual appeal.",
-      "Played an active role in system design processes, contributing to efficient and scalable app architecture.",
-    ],
-  ),
-  JobExperience(
-    color: Colors.greenAccent,
-    location: "Remote",
-    title: 'App Developer',
-    company: 'Kylo Apps',
-    startDate: 'Sep 2021',
-    endDate: 'Oct 2021',
-    bulletPoints: [
-      "Collaborated as a team member in developing a cryptocurrency wallet, akin to Trust Wallet, showcasing strong teamwork and blockchain app development expertise.",
-      "Proficiently integrated REST APIs into the application, enhancing its functionality and connectivity with external services."
-    ],
-  ),
-  JobExperience(
-    color: Colors.black,
-    location: "Remote",
-    title: 'Flutter App Intern',
-    company: 'Cogent Web Services',
-    startDate: 'Dec 2020',
-    endDate: 'June 2021',
-    bulletPoints: [
-      "Independently developed a Life Simulator game using Flutter from scratch, applying state-of-the-art state management practices to ensure a top-tier user experience.",
-      "Leveraged Flutter's robust features to craft an immersive and captivating gameplay experience, demonstrating proficiency in app development.",
-      "Successfully implemented Google Ads, in-app purchases, and Hive database for efficient user data storage and monetization strategies.",
-      "Generated creative ideas for client pitches, fostering creativity and ensuring the game's entertainment value and thought-provoking nature.",
-      "Published the game on the Play Store, achieving over 5,000 downloads, showcasing the ability to deliver a popular and engaging mobile application.",
-    ],
-  ),
+
+  // JobExperience(
+  //   color: Colors.orangeAccent,
+  //   location: "Lagos, Nigeria",
+  //   title: 'App Architecture Intern',
+  //   company: 'Habeato',
+  //   startDate: 'Oct 2021',
+  //   endDate: 'Nov 2021',
+  //   bulletPoints: [
+  //     "Collaborated with founders to develop a HealthifyMe clone, demonstrating strong teamwork and app development skills.",
+  //     "Engineered complex animations to enhance user experience and app visual appeal.",
+  //     "Played an active role in system design processes, contributing to efficient and scalable app architecture.",
+  //   ],
+  // ),
+  // JobExperience(
+  //   color: Colors.greenAccent,
+  //   location: "Remote",
+  //   title: 'App Developer',
+  //   company: 'Kylo Apps',
+  //   startDate: 'Sep 2021',
+  //   endDate: 'Oct 2021',
+  //   bulletPoints: [
+  //     "Collaborated as a team member in developing a cryptocurrency wallet, akin to Trust Wallet, showcasing strong teamwork and blockchain app development expertise.",
+  //     "Proficiently integrated REST APIs into the application, enhancing its functionality and connectivity with external services."
+  //   ],
+  // ),
+  // JobExperience(
+  //   color: Colors.black,
+  //   location: "Remote",
+  //   title: 'Flutter App Intern',
+  //   company: 'Cogent Web Services',
+  //   startDate: 'Dec 2020',
+  //   endDate: 'June 2021',
+  //   bulletPoints: [
+  //     "Independently developed a Life Simulator game using Flutter from scratch, applying state-of-the-art state management practices to ensure a top-tier user experience.",
+  //     "Leveraged Flutter's robust features to craft an immersive and captivating gameplay experience, demonstrating proficiency in app development.",
+  //     "Successfully implemented Google Ads, in-app purchases, and Hive database for efficient user data storage and monetization strategies.",
+  //     "Generated creative ideas for client pitches, fostering creativity and ensuring the game's entertainment value and thought-provoking nature.",
+  //     "Published the game on the Play Store, achieving over 5,000 downloads, showcasing the ability to deliver a popular and engaging mobile application.",
+  //   ],
+  // ),
 ];
 
-const String youtubeChannel = "https://www.youtube.com/@highcoder";
-const String linkedIn = "https://www.linkedin.com/in/high-coder/";
-const String github = "https://github.com/high-coder";
-const String twitter = "https://twitter.com/highcoder__";
+const String linkedIn =
+    "https://www.linkedin.com/in/emmanuel-adeniyi-b48812239/";
+const String github = "https://github.com/Adeniyi8004";
+const String whatsapp = "https://wa.me/2348118728004";
 const String topMate = "https://topmate.io/highcoder";
 const String resumeLink =
     "https://drive.google.com/file/d/1LO3Km6fFkJVW92MNXRLSYl--E9YlTHJd/view";
-const String email = "deepakmittal941@gmail.com";
+const String email = "adeniyiemmanuel1000@gmail.com";
 String introduction =
-    "Welcome to my portfolio website, this website is highly inspired(almost copied) from Pawan Kumar.\n\nI am a Developer with 3 years of experience in flutter. Worked in many startups most recently worked with Stimuler an application that helps prepare students for Ielts and other english exams.\n\nWhen i am not developing I am mainly watching some movies or series or making stuff on Youtube or just watching fireship";
+    "With nearly a decade of hands‑on IT and software engineering experience, I’m a Mobile Developer & Cybersecurity Analyst who thrives at the intersection of secure, scalable applications and cutting‑edge tech. From my first role as an IT Intern at DNY Initiatives—where I built foundational skills in data analysis, network setup, and system maintenance—to my work today developing mission‑critical mobile solutions.\n\nWhen i am not developing I am mainly expanding my technical breadth";
 const String playApps =
-    "https://play.google.com/store/apps/developer?id=AppyMonk";
+    "https://play.google.com/store/apps/details?id=ng.com.payit.app&hl=en_SG";
 
 List<SkillsModel> skills = [
   SkillsModel(skillName: "Flutter", colorS: Colors.blue, iconPath: "random"),
@@ -267,7 +268,7 @@ List<SkillsModel> skills = [
   ),
   SkillsModel(
     skillName: "Github",
-    colorS: Colors.yellow,
+    colorS: Colors.red,
   ),
   SkillsModel(
     skillName: "Dart",
@@ -297,10 +298,13 @@ List<SkillsModel> skills = [
     skillName: "REST API",
     colorS: Colors.yellow,
   ),
+  SkillsModel(
+    skillName: "Linux",
+    colorS: Colors.green,
+  ),
 ];
 
 List<SkillsModel> languages = [
-  SkillsModel(skillName: "Punjabi", colorS: Colors.orange),
-  SkillsModel(skillName: "Hindi", colorS: Colors.black),
+  SkillsModel(skillName: "Yoruba", colorS: Colors.orange),
   SkillsModel(skillName: "English", colorS: Colors.blueGrey),
 ];

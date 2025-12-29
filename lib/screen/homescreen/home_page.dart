@@ -2,6 +2,7 @@ import 'package:auto_size_text/auto_size_text.dart';
 import 'package:awesome_portfolio/consts/data.dart';
 import 'package:awesome_portfolio/providers/current_state.dart';
 import 'package:awesome_portfolio/providers/theme_provider.dart';
+import 'package:awesome_portfolio/widgets/quote_container.dart';
 import 'package:custom_button_builder/custom_button_builder.dart';
 import 'package:device_frame/device_frame.dart';
 import 'package:flutter/material.dart';
@@ -43,9 +44,12 @@ class HomePage extends StatelessWidget {
             },
           ),
           size.height > 600
-              ? const Rain(
-                  oposite: false,
-                  top: 300,
+              ? const Positioned(
+                  left: 0,
+                  child: Rain(
+                    oposite: false,
+                    top: 300,
+                  ),
                 )
               : Container(),
           Selector<CurrentState, String>(
@@ -60,9 +64,12 @@ class HomePage extends StatelessWidget {
             },
           ),
           size.height > 600
-              ? const Rain(
-                  oposite: true,
-                  top: 50,
+              ? const Positioned(
+                  left: 0,
+                  child: Rain(
+                    oposite: true,
+                    top: 50,
+                  ),
                 )
               : Container(),
           Column(
@@ -102,27 +109,44 @@ class HomePage extends StatelessWidget {
                                         ..setEntry(3, 2, 0.01)
                                         ..rotateY(-0.06),
                                       alignment: FractionalOffset.center,
-                                      child: Row(
+                                      child: Column(
+                                        mainAxisAlignment:
+                                            MainAxisAlignment.center,
                                         children: [
                                           Flexible(
-                                            child: Center(
-                                              child: Padding(
-                                                padding:
-                                                    const EdgeInsets.all(10),
-                                                child: AutoSizeText(
-                                                  'HighCoder',
-                                                  style: GoogleFonts.exo(
-                                                      fontSize: 35,
-                                                      color: Colors.white,
-                                                      fontWeight:
-                                                          FontWeight.bold),
-                                                  maxFontSize: 35,
-                                                  minFontSize: 15,
-                                                  maxLines: 1,
-                                                ).animate().fadeIn(
-                                                    delay: .8.seconds,
-                                                    duration: .7.seconds),
-                                              ),
+                                            child: Padding(
+                                              padding: const EdgeInsets.all(10),
+                                              child: AutoSizeText(
+                                                'ImmAde',
+                                                style: GoogleFonts.exo(
+                                                    fontSize: 35,
+                                                    color: Colors.white,
+                                                    fontWeight:
+                                                        FontWeight.bold),
+                                                maxFontSize: 35,
+                                                minFontSize: 15,
+                                                maxLines: 1,
+                                              ).animate().fadeIn(
+                                                  delay: .8.seconds,
+                                                  duration: .7.seconds),
+                                            ),
+                                          ),
+                                          Flexible(
+                                            child: Padding(
+                                              padding: const EdgeInsets.all(10),
+                                              child: AutoSizeText(
+                                                'Portfolio',
+                                                style: GoogleFonts.exo(
+                                                    fontSize: 35,
+                                                    color: Colors.white,
+                                                    fontWeight:
+                                                        FontWeight.bold),
+                                                maxFontSize: 35,
+                                                minFontSize: 15,
+                                                maxLines: 1,
+                                              ).animate().fadeIn(
+                                                  delay: .8.seconds,
+                                                  duration: .7.seconds),
                                             ),
                                           ),
                                         ],
@@ -141,7 +165,7 @@ class HomePage extends StatelessWidget {
                               alignment: Alignment.topCenter,
                               child: FrostedWidget(
                                 onPressed: () {
-                                  currentState.launchInBrowser(topMate);
+                                  currentState.launchInBrowser(whatsapp);
                                 },
                                 childW: Center(
                                   child: Container(
@@ -151,7 +175,7 @@ class HomePage extends StatelessWidget {
                                           MainAxisAlignment.center,
                                       children: [
                                         Image.asset(
-                                          "assets/icons/topMate.png",
+                                          "assets/images/whatsapp.png",
                                           width: 50 *
                                               theme.widthRatio *
                                               theme.heightRatio,
@@ -274,38 +298,16 @@ class HomePage extends StatelessWidget {
                                       padding:
                                           EdgeInsets.all(10 * theme.widthRatio),
                                       child: Center(
-                                          child: Column(
-                                        crossAxisAlignment:
-                                            CrossAxisAlignment.start,
-                                        mainAxisAlignment:
-                                            MainAxisAlignment.center,
-                                        children: [
-                                          AutoSizeText(
-                                            '"Don\'t run after success run after perfection success will follow."',
-                                            style: GoogleFonts.inter(
-                                                // fontSize: 30,
-                                                color: Colors.white,
-                                                fontWeight: FontWeight.w400),
-                                            maxFontSize: 25,
-                                            minFontSize: 10,
-                                            maxLines: 3,
-                                          ),
-                                          Align(
-                                              alignment: Alignment.bottomRight,
-                                              child: AutoSizeText(
-                                                '-Baba Ranchhoddas',
-                                                style: GoogleFonts.inter(
-                                                    // fontSize: 12,
-                                                    color: Colors.white
-                                                        .withOpacity(0.6),
-                                                    fontWeight:
-                                                        FontWeight.w400),
-                                                maxFontSize: 12,
-                                                minFontSize: 6,
-                                                maxLines: 1,
-                                              )),
-                                        ],
-                                      )),
+                                        child: // inside the FrostedWidget childW: Center( child: Container( ... ) )
+                                            QuoteCarousel(
+                                          width: 245 * theme.widthRatio,
+                                          height: 175.5 * theme.heightRatio,
+                                          quotes:
+                                              defaultQuotes, // or provide your own list here
+                                          autoPlayDuration:
+                                              const Duration(seconds: 5),
+                                        ),
+                                      ),
                                     ),
                                   ).animate().fadeIn(
                                       delay: 1.seconds, duration: .7.seconds),
